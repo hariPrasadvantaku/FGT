@@ -1,0 +1,16 @@
+# Compiled files
+*.class
+bin/
+target/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
+
+# OS files
+.DS_Store
